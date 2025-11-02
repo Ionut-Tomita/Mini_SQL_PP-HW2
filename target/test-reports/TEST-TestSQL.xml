@@ -1,0 +1,496 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite hostname="ionut-IdeaPad-5-15IIL05" name="TestSQL" tests="24" errors="0" failures="5" skipped="0" time="0.077" timestamp="2024-05-04T20:03:53">
+          <properties>
+      <property name="java.specification.version" value="19"/><property name="sun.jnu.encoding" value="UTF-8"/><property name="sun.arch.data.model" value="64"/><property name="sbt.supershell" value="false"/><property name="java.vendor.url" value="https://aws.amazon.com/corretto/"/><property name="sun.boot.library.path" value="/home/ionut/.jdks/corretto-19.0.2/lib"/><property name="sun.java.command" value="/home/ionut/.local/share/JetBrains/IntelliJIdea2023.3/Scala/launcher/sbt-launch.jar early(addPluginSbtFile=&quot;&quot;&quot;/tmp/idea.sbt&quot;&quot;&quot;) ; set ideaPort in Global := 41955 ; idea-shell"/><property name="jdk.debug" value="release"/><property name="sun.stderr.encoding" value="UTF-8"/><property name="java.specification.vendor" value="Oracle Corporation"/><property name="java.version.date" value="2023-01-17"/><property name="java.home" value="/home/ionut/.jdks/corretto-19.0.2"/><property name="file.separator" value="/"/><property name="java.vm.compressedOopsMode" value="32-bit"/><property name="sun.stdout.encoding" value="UTF-8"/><property name="line.separator" value="
+"/><property name="java.vm.specification.vendor" value="Oracle Corporation"/><property name="java.specification.name" value="Java Platform API Specification"/><property name="idea.installation.dir" value="/home/ionut/Desktop/idea-IU-233.14808.21"/><property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/><property name="java.runtime.version" value="19.0.2+7-FR"/><property name="user.name" value="ionut"/><property name="log4j.ignoreTCL" value="true"/><property name="file.encoding" value="UTF-8"/><property name="jnidispatch.path" value="/home/ionut/.cache/JNA/temp/jna15919702722114945105.tmp"/><property name="java.vendor.version" value="Corretto-19.0.2.7.1"/><property name="jna.loaded" value="true"/><property name="java.io.tmpdir" value="/tmp"/><property name="java.version" value="19.0.2"/><property name="java.vm.specification.name" value="Java Virtual Machine Specification"/><property name="native.encoding" value="UTF-8"/><property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/><property name="stderr.encoding" value="UTF-8"/><property name="java.vendor" value="Amazon.com Inc."/><property name="sun.io.unicode.encoding" value="UnicodeLittle"/><property name="java.class.path" value="/home/ionut/.local/share/JetBrains/IntelliJIdea2023.3/Scala/launcher/sbt-launch.jar"/><property name="java.vm.vendor" value="Amazon.com Inc."/><property name="jline.shutdownhook" value="false"/><property name="user.timezone" value="Europe/Bucharest"/><property name="java.vm.specification.version" value="19"/><property name="os.name" value="Linux"/><property name="sun.java.launcher" value="SUN_STANDARD"/><property name="user.country" value="US"/><property name="sun.cpu.endian" value="little"/><property name="user.home" value="/home/ionut"/><property name="user.language" value="en"/><property name="sbt.ipcsocket.tmpdir" value="/run/user/1000/.sbtcfb51452/ipcsocket"/><property name="swoval.tmpdir" value="/run/user/1000/.sbtcfb51452/swoval"/><property name="jline.esc.timeout" value="0"/><property name="stdout.encoding" value="UTF-8"/><property name="path.separator" value=":"/><property name="os.version" value="6.5.0-28-generic"/><property name="jna.nosys" value="true"/><property name="java.runtime.name" value="OpenJDK Runtime Environment"/><property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/><property name="jna.platform.library.path" value="/usr/lib/x86_64-linux-gnu:/lib/x86_64-linux-gnu:/usr/lib64:/lib64:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu/libfakeroot"/><property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-19/issues/"/><property name="user.dir" value="/home/ionut/Desktop/PP/skel2"/><property name="os.arch" value="amd64"/><property name="idea.managed" value="true"/><property name="java.vm.info" value="mixed mode, sharing"/><property name="java.vm.version" value="19.0.2+7-FR"/><property name="java.class.version" value="63.0"/>
+    </properties>
+          <testcase classname="TestSQL" name="TDA DB 1" time="0.016">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA DB 2" time="0.006">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA DB 3" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA DB 4" time="0.019">
+                      <failure message="&quot;name,price,country,[type,rating,name1
+Hershey's,1.50,USA,Chocolate,1,Hershey's
+M&amp;M's,1.25,USA,Chocolate,2,M&amp;M's
+Twix,1.50,USA,Chocolate,1,Twix
+Haribo,1.25,Germany,Gummy,5,Haribo]&quot; did not equal &quot;name,price,country,[rating,type
+Hershey's,1.50,USA,5;1,Chocolate
+M&amp;M's,1.25,USA,4;2,Chocolate
+Twix,1.50,USA,4;1,Chocolate
+Haribo,1.25,Germany,5,Gummy
+Sour Patch Kids,,USA,3,Sour
+Skittles,,USA,4,Fruity
+Lindt,,Switzerland,5,Chocolate
+Trolli,,Germany,4,Gummy
+Ferrero Rocher,,Italy,5,Chocolate
+Prince Polo,1.00,,4,
+Unicorn Bar,2.00,,4,
+Oreo,1.00,,2,]&quot;" type="org.scalatest.exceptions.TestFailedException">org.scalatest.exceptions.TestFailedException: &quot;name,price,country,[type,rating,name1
+Hershey's,1.50,USA,Chocolate,1,Hershey's
+M&amp;M's,1.25,USA,Chocolate,2,M&amp;M's
+Twix,1.50,USA,Chocolate,1,Twix
+Haribo,1.25,Germany,Gummy,5,Haribo]&quot; did not equal &quot;name,price,country,[rating,type
+Hershey's,1.50,USA,5;1,Chocolate
+M&amp;M's,1.25,USA,4;2,Chocolate
+Twix,1.50,USA,4;1,Chocolate
+Haribo,1.25,Germany,5,Gummy
+Sour Patch Kids,,USA,3,Sour
+Skittles,,USA,4,Fruity
+Lindt,,Switzerland,5,Chocolate
+Trolli,,Germany,4,Gummy
+Ferrero Rocher,,Italy,5,Chocolate
+Prince Polo,1.00,,4,
+Unicorn Bar,2.00,,4,
+Oreo,1.00,,2,]&quot;
+	at org.scalatest.Assertions.newAssertionFailedException(Assertions.scala:476)
+	at org.scalatest.Assertions.newAssertionFailedException$(Assertions.scala:421)
+	at org.scalatest.Assertions$.newAssertionFailedException(Assertions.scala:1385)
+	at org.scalatest.Assertions$AssertionsHelper.macroAssert(Assertions.scala:1460)
+	at TestSQL.testFun$proxy4$1(TestSQL.scala:70)
+	at TestSQL.fun$proxy1$1$$anonfun$4(TestSQL.scala:31)
+	at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)
+	at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)
+	at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)
+	at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)
+	at org.scalatest.Transformer.apply(Transformer.scala:22)
+	at org.scalatest.Transformer.apply(Transformer.scala:21)
+	at org.scalatest.funspec.AnyFunSpecLike$$anon$1.apply(AnyFunSpecLike.scala:485)
+	at org.scalatest.TestSuite.withFixture(TestSuite.scala:196)
+	at org.scalatest.TestSuite.withFixture$(TestSuite.scala:138)
+	at org.scalatest.funspec.AnyFunSpec.withFixture(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.invokeWithFixture$1(AnyFunSpecLike.scala:491)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$$anonfun$1(AnyFunSpecLike.scala:495)
+	at org.scalatest.SuperEngine.runTestImpl(Engine.scala:306)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest(AnyFunSpecLike.scala:495)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTest(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$$anonfun$1(AnyFunSpecLike.scala:528)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:413)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:390)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:427)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:396)
+	at org.scalatest.SuperEngine.runTestsImpl(Engine.scala:475)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests(AnyFunSpecLike.scala:528)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTests(AnyFunSpec.scala:1631)
+	at org.scalatest.Suite.run(Suite.scala:1114)
+	at org.scalatest.Suite.run$(Suite.scala:564)
+	at org.scalatest.funspec.AnyFunSpec.org$scalatest$funspec$AnyFunSpecLike$$super$run(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.run$$anonfun$1(AnyFunSpecLike.scala:532)
+	at org.scalatest.SuperEngine.runImpl(Engine.scala:535)
+	at org.scalatest.funspec.AnyFunSpecLike.run(AnyFunSpecLike.scala:532)
+	at org.scalatest.funspec.AnyFunSpecLike.run$(AnyFunSpecLike.scala:49)
+	at TestSQL.org$scalatest$BeforeAndAfterAll$$super$run(TestSQL.scala:4)
+	at org.scalatest.BeforeAndAfterAll.liftedTree1$1(BeforeAndAfterAll.scala:213)
+	at org.scalatest.BeforeAndAfterAll.run(BeforeAndAfterAll.scala:217)
+	at org.scalatest.BeforeAndAfterAll.run$(BeforeAndAfterAll.scala:135)
+	at TestSQL.run(TestSQL.scala:4)
+	at org.scalatest.tools.Framework.org$scalatest$tools$Framework$$runSuite(Framework.scala:321)
+	at org.scalatest.tools.Framework$ScalaTestTask.execute(Framework.scala:517)
+	at sbt.TestRunner.runTest$1(TestFramework.scala:153)
+	at sbt.TestRunner.run(TestFramework.scala:168)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.$anonfun$apply$1(TestFramework.scala:336)
+	at sbt.TestFramework$.sbt$TestFramework$$withContextLoader(TestFramework.scala:296)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFunction.apply(TestFramework.scala:348)
+	at sbt.Tests$.$anonfun$toTask$1(Tests.scala:436)
+	at sbt.std.Transform$$anon$3.$anonfun$apply$2(Transform.scala:47)
+	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+	at sbt.Execute.work(Execute.scala:292)
+	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:577)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+</failure>
+                    </testcase><testcase classname="TestSQL" name="TDA Table 1" time="0.003">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA Table 2" time="0.004">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA Table 3" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA Table 4" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA Table 5" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="TDA Table 6" time="0.003">
+                      
+                    </testcase><testcase classname="TestSQL" name="implicits 1" time="0.004">
+                      
+                    </testcase><testcase classname="TestSQL" name="implicits 2" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 1" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 2" time="0.001">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 3" time="0.003">
+                      <failure message="&quot;name,price,country,[type,rating,name1
+Hershey's,1.50,USA,Chocolate,1,Hershey's
+M&amp;M's,1.25,USA,Chocolate,2,M&amp;M's
+Twix,1.50,USA,Chocolate,1,Twix
+Haribo,1.25,Germany,Gummy,5,Haribo]&quot; did not equal &quot;name,price,country,[rating,type
+Hershey's,1.50,USA,5;1,Chocolate
+M&amp;M's,1.25,USA,4;2,Chocolate
+Twix,1.50,USA,4;1,Chocolate
+Haribo,1.25,Germany,5,Gummy
+Sour Patch Kids,,USA,3,Sour
+Skittles,,USA,4,Fruity
+Lindt,,Switzerland,5,Chocolate
+Trolli,,Germany,4,Gummy
+Ferrero Rocher,,Italy,5,Chocolate
+Prince Polo,1.00,,4,
+Unicorn Bar,2.00,,4,
+Oreo,1.00,,2,]&quot;" type="org.scalatest.exceptions.TestFailedException">org.scalatest.exceptions.TestFailedException: &quot;name,price,country,[type,rating,name1
+Hershey's,1.50,USA,Chocolate,1,Hershey's
+M&amp;M's,1.25,USA,Chocolate,2,M&amp;M's
+Twix,1.50,USA,Chocolate,1,Twix
+Haribo,1.25,Germany,Gummy,5,Haribo]&quot; did not equal &quot;name,price,country,[rating,type
+Hershey's,1.50,USA,5;1,Chocolate
+M&amp;M's,1.25,USA,4;2,Chocolate
+Twix,1.50,USA,4;1,Chocolate
+Haribo,1.25,Germany,5,Gummy
+Sour Patch Kids,,USA,3,Sour
+Skittles,,USA,4,Fruity
+Lindt,,Switzerland,5,Chocolate
+Trolli,,Germany,4,Gummy
+Ferrero Rocher,,Italy,5,Chocolate
+Prince Polo,1.00,,4,
+Unicorn Bar,2.00,,4,
+Oreo,1.00,,2,]&quot;
+	at org.scalatest.Assertions.newAssertionFailedException(Assertions.scala:476)
+	at org.scalatest.Assertions.newAssertionFailedException$(Assertions.scala:421)
+	at org.scalatest.Assertions$.newAssertionFailedException(Assertions.scala:1385)
+	at org.scalatest.Assertions$AssertionsHelper.macroAssert(Assertions.scala:1460)
+	at TestSQL.testFun$proxy15$1(TestSQL.scala:189)
+	at TestSQL.fun$proxy4$1$$anonfun$3(TestSQL.scala:150)
+	at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)
+	at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)
+	at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)
+	at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)
+	at org.scalatest.Transformer.apply(Transformer.scala:22)
+	at org.scalatest.Transformer.apply(Transformer.scala:21)
+	at org.scalatest.funspec.AnyFunSpecLike$$anon$1.apply(AnyFunSpecLike.scala:485)
+	at org.scalatest.TestSuite.withFixture(TestSuite.scala:196)
+	at org.scalatest.TestSuite.withFixture$(TestSuite.scala:138)
+	at org.scalatest.funspec.AnyFunSpec.withFixture(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.invokeWithFixture$1(AnyFunSpecLike.scala:491)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$$anonfun$1(AnyFunSpecLike.scala:495)
+	at org.scalatest.SuperEngine.runTestImpl(Engine.scala:306)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest(AnyFunSpecLike.scala:495)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTest(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$$anonfun$1(AnyFunSpecLike.scala:528)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:413)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:390)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:427)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:396)
+	at org.scalatest.SuperEngine.runTestsImpl(Engine.scala:475)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests(AnyFunSpecLike.scala:528)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTests(AnyFunSpec.scala:1631)
+	at org.scalatest.Suite.run(Suite.scala:1114)
+	at org.scalatest.Suite.run$(Suite.scala:564)
+	at org.scalatest.funspec.AnyFunSpec.org$scalatest$funspec$AnyFunSpecLike$$super$run(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.run$$anonfun$1(AnyFunSpecLike.scala:532)
+	at org.scalatest.SuperEngine.runImpl(Engine.scala:535)
+	at org.scalatest.funspec.AnyFunSpecLike.run(AnyFunSpecLike.scala:532)
+	at org.scalatest.funspec.AnyFunSpecLike.run$(AnyFunSpecLike.scala:49)
+	at TestSQL.org$scalatest$BeforeAndAfterAll$$super$run(TestSQL.scala:4)
+	at org.scalatest.BeforeAndAfterAll.liftedTree1$1(BeforeAndAfterAll.scala:213)
+	at org.scalatest.BeforeAndAfterAll.run(BeforeAndAfterAll.scala:217)
+	at org.scalatest.BeforeAndAfterAll.run$(BeforeAndAfterAll.scala:135)
+	at TestSQL.run(TestSQL.scala:4)
+	at org.scalatest.tools.Framework.org$scalatest$tools$Framework$$runSuite(Framework.scala:321)
+	at org.scalatest.tools.Framework$ScalaTestTask.execute(Framework.scala:517)
+	at sbt.TestRunner.runTest$1(TestFramework.scala:153)
+	at sbt.TestRunner.run(TestFramework.scala:168)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.$anonfun$apply$1(TestFramework.scala:336)
+	at sbt.TestFramework$.sbt$TestFramework$$withContextLoader(TestFramework.scala:296)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFunction.apply(TestFramework.scala:348)
+	at sbt.Tests$.$anonfun$toTask$1(Tests.scala:436)
+	at sbt.std.Transform$$anon$3.$anonfun$apply$2(Transform.scala:47)
+	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+	at sbt.Execute.work(Execute.scala:292)
+	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:577)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+</failure>
+                    </testcase><testcase classname="TestSQL" name="prettier language 4" time="0.001">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 5" time="0.001">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 6" time="0.001">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 7" time="0.002">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 8" time="0.0">
+                      
+                    </testcase><testcase classname="TestSQL" name="prettier language 9" time="0.001">
+                      
+                    </testcase><testcase classname="TestSQL" name="killJackSparrow 1" time="0.0">
+                      <failure message="None.get" type="java.util.NoSuchElementException">java.util.NoSuchElementException: None.get
+	at scala.None$.get(Option.scala:627)
+	at scala.None$.get(Option.scala:626)
+	at TestSQL.testFun$proxy22$1(TestSQL.scala:301)
+	at TestSQL.fun$proxy5$1$$anonfun$1(TestSQL.scala:300)
+	at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)
+	at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)
+	at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)
+	at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)
+	at org.scalatest.Transformer.apply(Transformer.scala:22)
+	at org.scalatest.Transformer.apply(Transformer.scala:21)
+	at org.scalatest.funspec.AnyFunSpecLike$$anon$1.apply(AnyFunSpecLike.scala:485)
+	at org.scalatest.TestSuite.withFixture(TestSuite.scala:196)
+	at org.scalatest.TestSuite.withFixture$(TestSuite.scala:138)
+	at org.scalatest.funspec.AnyFunSpec.withFixture(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.invokeWithFixture$1(AnyFunSpecLike.scala:491)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$$anonfun$1(AnyFunSpecLike.scala:495)
+	at org.scalatest.SuperEngine.runTestImpl(Engine.scala:306)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest(AnyFunSpecLike.scala:495)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTest(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$$anonfun$1(AnyFunSpecLike.scala:528)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:413)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:390)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:427)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:396)
+	at org.scalatest.SuperEngine.runTestsImpl(Engine.scala:475)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests(AnyFunSpecLike.scala:528)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTests(AnyFunSpec.scala:1631)
+	at org.scalatest.Suite.run(Suite.scala:1114)
+	at org.scalatest.Suite.run$(Suite.scala:564)
+	at org.scalatest.funspec.AnyFunSpec.org$scalatest$funspec$AnyFunSpecLike$$super$run(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.run$$anonfun$1(AnyFunSpecLike.scala:532)
+	at org.scalatest.SuperEngine.runImpl(Engine.scala:535)
+	at org.scalatest.funspec.AnyFunSpecLike.run(AnyFunSpecLike.scala:532)
+	at org.scalatest.funspec.AnyFunSpecLike.run$(AnyFunSpecLike.scala:49)
+	at TestSQL.org$scalatest$BeforeAndAfterAll$$super$run(TestSQL.scala:4)
+	at org.scalatest.BeforeAndAfterAll.liftedTree1$1(BeforeAndAfterAll.scala:213)
+	at org.scalatest.BeforeAndAfterAll.run(BeforeAndAfterAll.scala:217)
+	at org.scalatest.BeforeAndAfterAll.run$(BeforeAndAfterAll.scala:135)
+	at TestSQL.run(TestSQL.scala:4)
+	at org.scalatest.tools.Framework.org$scalatest$tools$Framework$$runSuite(Framework.scala:321)
+	at org.scalatest.tools.Framework$ScalaTestTask.execute(Framework.scala:517)
+	at sbt.TestRunner.runTest$1(TestFramework.scala:153)
+	at sbt.TestRunner.run(TestFramework.scala:168)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.$anonfun$apply$1(TestFramework.scala:336)
+	at sbt.TestFramework$.sbt$TestFramework$$withContextLoader(TestFramework.scala:296)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFunction.apply(TestFramework.scala:348)
+	at sbt.Tests$.$anonfun$toTask$1(Tests.scala:436)
+	at sbt.std.Transform$$anon$3.$anonfun$apply$2(Transform.scala:47)
+	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+	at sbt.Execute.work(Execute.scala:292)
+	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:577)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+</failure>
+                    </testcase><testcase classname="TestSQL" name="insertLinesThenSort 1" time="0.0">
+                      <failure message="an implementation is missing" type="scala.NotImplementedError">scala.NotImplementedError: an implementation is missing
+	at scala.Predef$.$qmark$qmark$qmark(Predef.scala:344)
+	at Queries$.insertLinesThenSort(Queries.scala:10)
+	at TestSQL.testFun$proxy23$1(TestSQL.scala:319)
+	at TestSQL.fun$proxy6$1$$anonfun$1(TestSQL.scala:318)
+	at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)
+	at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)
+	at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)
+	at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)
+	at org.scalatest.Transformer.apply(Transformer.scala:22)
+	at org.scalatest.Transformer.apply(Transformer.scala:21)
+	at org.scalatest.funspec.AnyFunSpecLike$$anon$1.apply(AnyFunSpecLike.scala:485)
+	at org.scalatest.TestSuite.withFixture(TestSuite.scala:196)
+	at org.scalatest.TestSuite.withFixture$(TestSuite.scala:138)
+	at org.scalatest.funspec.AnyFunSpec.withFixture(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.invokeWithFixture$1(AnyFunSpecLike.scala:491)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$$anonfun$1(AnyFunSpecLike.scala:495)
+	at org.scalatest.SuperEngine.runTestImpl(Engine.scala:306)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest(AnyFunSpecLike.scala:495)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTest(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$$anonfun$1(AnyFunSpecLike.scala:528)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:413)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:390)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:427)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:396)
+	at org.scalatest.SuperEngine.runTestsImpl(Engine.scala:475)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests(AnyFunSpecLike.scala:528)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTests(AnyFunSpec.scala:1631)
+	at org.scalatest.Suite.run(Suite.scala:1114)
+	at org.scalatest.Suite.run$(Suite.scala:564)
+	at org.scalatest.funspec.AnyFunSpec.org$scalatest$funspec$AnyFunSpecLike$$super$run(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.run$$anonfun$1(AnyFunSpecLike.scala:532)
+	at org.scalatest.SuperEngine.runImpl(Engine.scala:535)
+	at org.scalatest.funspec.AnyFunSpecLike.run(AnyFunSpecLike.scala:532)
+	at org.scalatest.funspec.AnyFunSpecLike.run$(AnyFunSpecLike.scala:49)
+	at TestSQL.org$scalatest$BeforeAndAfterAll$$super$run(TestSQL.scala:4)
+	at org.scalatest.BeforeAndAfterAll.liftedTree1$1(BeforeAndAfterAll.scala:213)
+	at org.scalatest.BeforeAndAfterAll.run(BeforeAndAfterAll.scala:217)
+	at org.scalatest.BeforeAndAfterAll.run$(BeforeAndAfterAll.scala:135)
+	at TestSQL.run(TestSQL.scala:4)
+	at org.scalatest.tools.Framework.org$scalatest$tools$Framework$$runSuite(Framework.scala:321)
+	at org.scalatest.tools.Framework$ScalaTestTask.execute(Framework.scala:517)
+	at sbt.TestRunner.runTest$1(TestFramework.scala:153)
+	at sbt.TestRunner.run(TestFramework.scala:168)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.$anonfun$apply$1(TestFramework.scala:336)
+	at sbt.TestFramework$.sbt$TestFramework$$withContextLoader(TestFramework.scala:296)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFunction.apply(TestFramework.scala:348)
+	at sbt.Tests$.$anonfun$toTask$1(Tests.scala:436)
+	at sbt.std.Transform$$anon$3.$anonfun$apply$2(Transform.scala:47)
+	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+	at sbt.Execute.work(Execute.scala:292)
+	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:577)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+</failure>
+                    </testcase><testcase classname="TestSQL" name="youngAdultHobbiesJ 1" time="0.0">
+                      <failure message="an implementation is missing" type="scala.NotImplementedError">scala.NotImplementedError: an implementation is missing
+	at scala.Predef$.$qmark$qmark$qmark(Predef.scala:344)
+	at Queries$.youngAdultHobbiesJ(Queries.scala:12)
+	at TestSQL.testFun$proxy24$1(TestSQL.scala:333)
+	at TestSQL.fun$proxy7$1$$anonfun$1(TestSQL.scala:332)
+	at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)
+	at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)
+	at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)
+	at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)
+	at org.scalatest.Transformer.apply(Transformer.scala:22)
+	at org.scalatest.Transformer.apply(Transformer.scala:21)
+	at org.scalatest.funspec.AnyFunSpecLike$$anon$1.apply(AnyFunSpecLike.scala:485)
+	at org.scalatest.TestSuite.withFixture(TestSuite.scala:196)
+	at org.scalatest.TestSuite.withFixture$(TestSuite.scala:138)
+	at org.scalatest.funspec.AnyFunSpec.withFixture(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.invokeWithFixture$1(AnyFunSpecLike.scala:491)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$$anonfun$1(AnyFunSpecLike.scala:495)
+	at org.scalatest.SuperEngine.runTestImpl(Engine.scala:306)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest(AnyFunSpecLike.scala:495)
+	at org.scalatest.funspec.AnyFunSpecLike.runTest$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTest(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$$anonfun$1(AnyFunSpecLike.scala:528)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:413)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:390)
+	at org.scalatest.SuperEngine.traverseSubNodes$1$$anonfun$1(Engine.scala:427)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:333)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:429)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:396)
+	at org.scalatest.SuperEngine.runTestsImpl(Engine.scala:475)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests(AnyFunSpecLike.scala:528)
+	at org.scalatest.funspec.AnyFunSpecLike.runTests$(AnyFunSpecLike.scala:49)
+	at org.scalatest.funspec.AnyFunSpec.runTests(AnyFunSpec.scala:1631)
+	at org.scalatest.Suite.run(Suite.scala:1114)
+	at org.scalatest.Suite.run$(Suite.scala:564)
+	at org.scalatest.funspec.AnyFunSpec.org$scalatest$funspec$AnyFunSpecLike$$super$run(AnyFunSpec.scala:1631)
+	at org.scalatest.funspec.AnyFunSpecLike.run$$anonfun$1(AnyFunSpecLike.scala:532)
+	at org.scalatest.SuperEngine.runImpl(Engine.scala:535)
+	at org.scalatest.funspec.AnyFunSpecLike.run(AnyFunSpecLike.scala:532)
+	at org.scalatest.funspec.AnyFunSpecLike.run$(AnyFunSpecLike.scala:49)
+	at TestSQL.org$scalatest$BeforeAndAfterAll$$super$run(TestSQL.scala:4)
+	at org.scalatest.BeforeAndAfterAll.liftedTree1$1(BeforeAndAfterAll.scala:213)
+	at org.scalatest.BeforeAndAfterAll.run(BeforeAndAfterAll.scala:217)
+	at org.scalatest.BeforeAndAfterAll.run$(BeforeAndAfterAll.scala:135)
+	at TestSQL.run(TestSQL.scala:4)
+	at org.scalatest.tools.Framework.org$scalatest$tools$Framework$$runSuite(Framework.scala:321)
+	at org.scalatest.tools.Framework$ScalaTestTask.execute(Framework.scala:517)
+	at sbt.TestRunner.runTest$1(TestFramework.scala:153)
+	at sbt.TestRunner.run(TestFramework.scala:168)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.$anonfun$apply$1(TestFramework.scala:336)
+	at sbt.TestFramework$.sbt$TestFramework$$withContextLoader(TestFramework.scala:296)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFramework$$anon$3$$anonfun$$lessinit$greater$1.apply(TestFramework.scala:336)
+	at sbt.TestFunction.apply(TestFramework.scala:348)
+	at sbt.Tests$.$anonfun$toTask$1(Tests.scala:436)
+	at sbt.std.Transform$$anon$3.$anonfun$apply$2(Transform.scala:47)
+	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+	at sbt.Execute.work(Execute.scala:292)
+	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:577)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+</failure>
+                    </testcase>
+          <system-out><![CDATA[]]></system-out>
+          <system-err><![CDATA[]]></system-err>
+        </testsuite>

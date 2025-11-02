@@ -1,0 +1,242 @@
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(TestSQL, org.scalatest.tools.Framework$$anon$1@3a690ec4, false, [SuiteSelector])[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(TestFilter, org.scalatest.tools.Framework$$anon$1@3a690ec4, false, [SuiteSelector])[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(TestDatabase, org.scalatest.tools.Framework$$anon$1@3a690ec4, false, [SuiteSelector])[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(TestTable, org.scalatest.tools.Framework$$anon$1@3a690ec4, false, [SuiteSelector])[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTestDatabase:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mcreate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mselect[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mdrop[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mindexing[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mjoin[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m- 1 *** FAILED ***[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  "...salary,address,title[,person_name[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  John,23,100000,654 Oak St,Engineer,John[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jane,27,200000,123 Main St,Manager,Jane[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Joe,30,300000,789 Maple St,CEO,Joe[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jill,25,80000,888 Elm St,Teacher,Jill[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jack,27,200000,112 Pine St,Doctor,Jack[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jen,24,100000,132 Cedar St,Nurse,Jen[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jenny,23,250000,161 Fir St,Programmer,Jenny[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jerry,28,400000,171 Larch St,Teacher,Jerry]" did not equal "...salary,address,title[[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  John,23,100000,123 Main St;654 Oak St,Engineer[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jane,27,200000,456 Elm St;123 Main St,Manager[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Joe,30,300000,789 Maple St,CEO[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jill,25,80000,101 Oak St;888 Elm St,Teacher[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jack,27,200000,112 Pine St,Doctor[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jen,24,100000,131 Cedar St;132 Cedar St,Nurse[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jenny,23,250000,161 Fir St,Programmer[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jerry,28,400000,171 Larch St,Teacher[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jim,26,,141 Birch St,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Jesse,29,,151 Spruce St,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Mona,,150000,789 Maple St,Banker[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Mimi,,120000,141 Birch St,Engineer]" (TestDatabase.scala:158)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Analysis:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  "...salary,address,title[,person_name[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJohn,23,100000,654 Oak St,Engineer,John[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJane,27,200000,123 Main St,Manager,Jane[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJoe,30,300000,789 Maple St,CEO,Joe[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJill,25,80000,888 Elm St,Teacher,Jill[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJack,27,200000,112 Pine St,Doctor,Jack[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJen,24,100000,132 Cedar St,Nurse,Jen[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJenny,23,250000,161 Fir St,Programmer,Jenny[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJerry,28,400000,171 Larch St,Teacher,Jerry]" -> "...salary,address,title[[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJohn,23,100000,123 Main St;654 Oak St,Engineer[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJane,27,200000,456 Elm St;123 Main St,Manager[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJoe,30,300000,789 Maple St,CEO[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJill,25,80000,101 Oak St;888 Elm St,Teacher[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJack,27,200000,112 Pine St,Doctor[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJen,24,100000,131 Cedar St;132 Cedar St,Nurse[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJenny,23,250000,161 Fir St,Programmer[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJerry,28,400000,171 Larch St,Teacher[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJim,26,,141 Birch St,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mJesse,29,,151 Spruce St,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mMona,,150000,789 Maple St,Banker[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mMimi,,120000,141 Birch St,Engineer]"[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTestFilter:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mimplicit[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32msyntactic sugars[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 3[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 4[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32meval[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 3[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 4[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 5[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 6[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 7[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 8[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTestTable:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mapply[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mtoString[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mfilter[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mdelete[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32minsert[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32msort[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mselect[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mupdate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTestSQL:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTDA DB[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 3[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m- 4 *** FAILED ***[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  "name,price,country,[type,rating,name1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Hershey's,1.50,USA,Chocolate,1,Hershey's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  M&M's,1.25,USA,Chocolate,2,M&M's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Twix,1.50,USA,Chocolate,1,Twix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Haribo,1.25,Germany,Gummy,5,Haribo]" did not equal "name,price,country,[rating,type[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Hershey's,1.50,USA,5;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  M&M's,1.25,USA,4;2,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Twix,1.50,USA,4;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Haribo,1.25,Germany,5,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Sour Patch Kids,,USA,3,Sour[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Skittles,,USA,4,Fruity[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Lindt,,Switzerland,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Trolli,,Germany,4,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Ferrero Rocher,,Italy,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Prince Polo,1.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Unicorn Bar,2.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Oreo,1.00,,2,]" (TestSQL.scala:70)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Analysis:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  "name,price,country,[type,rating,name1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHershey's,1.50,USA,Chocolate,1,Hershey's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mM&M's,1.25,USA,Chocolate,2,M&M's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mTwix,1.50,USA,Chocolate,1,Twix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHaribo,1.25,Germany,Gummy,5,Haribo]" -> "name,price,country,[rating,type[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHershey's,1.50,USA,5;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mM&M's,1.25,USA,4;2,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mTwix,1.50,USA,4;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHaribo,1.25,Germany,5,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mSour Patch Kids,,USA,3,Sour[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mSkittles,,USA,4,Fruity[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mLindt,,Switzerland,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mTrolli,,Germany,4,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mFerrero Rocher,,Italy,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mPrince Polo,1.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mUnicorn Bar,2.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mOreo,1.00,,2,]"[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTDA Table[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 3[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 4[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 5[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 6[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mimplicits[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mprettier language[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m- 3 *** FAILED ***[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  "name,price,country,[type,rating,name1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Hershey's,1.50,USA,Chocolate,1,Hershey's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  M&M's,1.25,USA,Chocolate,2,M&M's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Twix,1.50,USA,Chocolate,1,Twix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Haribo,1.25,Germany,Gummy,5,Haribo]" did not equal "name,price,country,[rating,type[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Hershey's,1.50,USA,5;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  M&M's,1.25,USA,4;2,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Twix,1.50,USA,4;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Haribo,1.25,Germany,5,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Sour Patch Kids,,USA,3,Sour[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Skittles,,USA,4,Fruity[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Lindt,,Switzerland,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Trolli,,Germany,4,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Ferrero Rocher,,Italy,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Prince Polo,1.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Unicorn Bar,2.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Oreo,1.00,,2,]" (TestSQL.scala:189)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  Analysis:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  "name,price,country,[type,rating,name1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHershey's,1.50,USA,Chocolate,1,Hershey's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mM&M's,1.25,USA,Chocolate,2,M&M's[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mTwix,1.50,USA,Chocolate,1,Twix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHaribo,1.25,Germany,Gummy,5,Haribo]" -> "name,price,country,[rating,type[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHershey's,1.50,USA,5;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mM&M's,1.25,USA,4;2,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mTwix,1.50,USA,4;1,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mHaribo,1.25,Germany,5,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mSour Patch Kids,,USA,3,Sour[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mSkittles,,USA,4,Fruity[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mLindt,,Switzerland,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mTrolli,,Germany,4,Gummy[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mFerrero Rocher,,Italy,5,Chocolate[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mPrince Polo,1.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mUnicorn Bar,2.00,,4,[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31mOreo,1.00,,2,]"[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 4[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 5[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 6[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 7[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 8[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 9[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mkillJackSparrow[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m- 1 *** FAILED ***[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  java.util.NoSuchElementException: None.get[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at scala.None$.get(Option.scala:627)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at scala.None$.get(Option.scala:626)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at TestSQL.testFun$proxy22$1(TestSQL.scala:301)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at TestSQL.fun$proxy5$1$$anonfun$1(TestSQL.scala:300)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply(Transformer.scala:22)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply(Transformer.scala:21)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  ...[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32minsertLinesThenSort[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m- 1 *** FAILED ***[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  scala.NotImplementedError: an implementation is missing[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at scala.Predef$.$qmark$qmark$qmark(Predef.scala:344)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at Queries$.insertLinesThenSort(Queries.scala:10)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at TestSQL.testFun$proxy23$1(TestSQL.scala:319)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at TestSQL.fun$proxy6$1$$anonfun$1(TestSQL.scala:318)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply(Transformer.scala:22)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply(Transformer.scala:21)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  ...[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32myoungAdultHobbiesJ[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m- 1 *** FAILED ***[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  scala.NotImplementedError: an implementation is missing[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at scala.Predef$.$qmark$qmark$qmark(Predef.scala:344)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at Queries$.youngAdultHobbiesJ(Queries.scala:12)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at TestSQL.testFun$proxy24$1(TestSQL.scala:333)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at TestSQL.fun$proxy7$1$$anonfun$1(TestSQL.scala:332)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply$$anonfun$1(Transformer.scala:22)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:31)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply(Transformer.scala:22)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  at org.scalatest.Transformer.apply(Transformer.scala:21)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m  ...[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 401 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 50[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 4, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 44, failed 6, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[31m*** 6 TESTS FAILED ***[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mPassed tests:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	TestFilter[0m
+[0m[[0m[0mdebug[0m] [0m[0m	TestTable[0m
+[0m[[0m[31merror[0m] [0m[0mFailed tests:[0m
+[0m[[0m[31merror[0m] [0m[0m	TestSQL[0m
+[0m[[0m[31merror[0m] [0m[0m	TestDatabase[0m
+[0m[[0m[31merror[0m] [0m[0m(Test / [31mtest[0m) sbt.TestsFailedException: Tests unsuccessful[0m
